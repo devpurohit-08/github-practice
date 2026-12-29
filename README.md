@@ -1,2 +1,2 @@
 # GitHub Practice Project
-This project contains github practice MADE BY ME
+This project contains github practice made by me
